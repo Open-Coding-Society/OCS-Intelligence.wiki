@@ -8,7 +8,7 @@ Please complete the steps outlined below to use OCS models within GitHub Copilot
 
 First, open the GitHub Copilot Chat Sidebar
 
-<img width="3840" height="2352" alt="image" src="https://github.com/user-attachments/assets/c5522839-824c-4cf8-9f91-c510673dbfde" />
+<img width="2688" height="1646" alt="699959723-c5522839-824c-4cf8-9f91-c510673dbfde (1) (1)" src="https://github.com/user-attachments/assets/7b3f8c4a-ee9d-4e6c-89ad-be4701613d49" />
 
 Click the plus in Copilot chat to open the model picker. It will likely say "Auto" if you are using GitHub Copilot:
 
