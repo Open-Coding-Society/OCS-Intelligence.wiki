@@ -22,41 +22,36 @@ __**Please request an API Key from the maintainers of OCS Intelligence**__
 Paste the following to add our models, following standard JSON conventions:
 
 ```json
-	{
-		"name": "ocs_intelligence",
-		"vendor": "customendpoint",
-		"apiKey": "${input:chat.lm.secret.-3581f028}",
-		"apiType": "chat-completions",
-		"models": [
-			{
-				"id": "qwen3.8:27b",
-				"name": "qwen3.8:27b",
-				"url": "https://ai.opencodingsociety.com/v1",
-				"toolCalling": true,
-				"vision": true,
-				"maxInputTokens": 163840,
-				"maxOutputTokens": 16384
-			},
-			{
-				"id": "gemma4:26b",
-				"name": "gemma4:26b",
-				"url": "https://ai.opencodingsociety.com/v1",
-				"toolCalling": true,
-				"vision": true,
-				"maxInputTokens": 256000,
-				"maxOutputTokens": 16384
-			},
-			{
-				"id": "qwen3.6:35b-a3b",
-				"name": "qwen3.6:35b-a3b",
-				"url": "https://ai.opencodingsociety.com/v1",
-				"toolCalling": true,
-				"vision": true,
-				"maxInputTokens": 128000,
-				"maxOutputTokens": 16000
-			}
-		]
-	}
+	"models": [
+		{
+			"id": "qwen3.8:27b",
+			"name": "qwen3.8:27b",
+			"url": "https://ai.opencodingsociety.com/v1",
+			"toolCalling": true,
+			"vision": true,
+			"maxInputTokens": 163840,
+			"maxOutputTokens": 16384
+		},
+		{
+			"id": "gemma4:26b",
+			"name": "gemma4:26b",
+			"url": "https://ai.opencodingsociety.com/v1",
+			"toolCalling": true,
+			"vision": true,
+			"maxInputTokens": 256000,
+			"maxOutputTokens": 16384
+		},
+		{
+			"id": "qwen3.6:35b-a3b",
+			"name": "qwen3.6:35b-a3b",
+			"url": "https://ai.opencodingsociety.com/v1",
+			"toolCalling": true,
+			"vision": true,
+			"maxInputTokens": 128000,
+			"maxOutputTokens": 16000
+		}
+	]
+
 ```
 
 
