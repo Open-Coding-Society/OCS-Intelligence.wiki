@@ -23,7 +23,7 @@ Paste the following to add our models, following standard JSON conventions:
 
 ```json
 	{
-		"name": "OCS Intelligence",
+		"name": "ocs_intelligence",
 		"vendor": "customendpoint",
 		"apiKey": "${input:chat.lm.secret.-3581f028}",
 		"apiType": "chat-completions",
